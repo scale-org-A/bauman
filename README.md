@@ -1,0 +1,1 @@
+[![Build Status](https://www.travis-ci.org/EmpireRo/bauman.svg?branch=master)](https://www.travis-ci.org/EmpireRo/bauman)
